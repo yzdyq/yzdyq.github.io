@@ -10,11 +10,32 @@
       <stop offset="1" stop-color="#fff5df" stop-opacity="0"/>
     </radialGradient>
   </defs>
+  <style>
+    #hero-glow {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: glow-breathe 12s ease-in-out infinite alternate;
+    }
+    #hero-star {
+      animation: star-float 8s ease-in-out infinite alternate;
+    }
+    @keyframes glow-breathe {
+      from { opacity: .8; transform: scale(.99); }
+      to { opacity: 1; transform: scale(1.02); }
+    }
+    @keyframes star-float {
+      from { transform: translateY(0); }
+      to { transform: translateY(-4px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #hero-glow, #hero-star { animation: none; }
+    }
+  </style>
   <rect width="1200" height="480" fill="url(#bg)"/>
-  <circle cx="900" cy="120" r="270" fill="url(#glow)"/>
+  <circle id="hero-glow" cx="900" cy="120" r="270" fill="url(#glow)"/>
   <path d="M0 390 Q300 260 590 390 T1200 350 V480 H0Z" fill="#4a2748" fill-opacity=".26"/>
   <circle cx="180" cy="110" r="8" fill="#fff8e9" fill-opacity=".8"/>
   <circle cx="300" cy="190" r="5" fill="#fff8e9" fill-opacity=".65"/>
   <circle cx="1030" cy="300" r="7" fill="#fff8e9" fill-opacity=".7"/>
-  <path d="M830 125l11 23 25 4-18 17 4 25-22-12-22 12 4-25-18-17 25-4z" fill="#fff8e9" fill-opacity=".6"/>
+  <path id="hero-star" d="M830 125l11 23 25 4-18 17 4 25-22-12-22 12 4-25-18-17 25-4z" fill="#fff8e9" fill-opacity=".6"/>
 </svg>

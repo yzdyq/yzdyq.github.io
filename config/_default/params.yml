@@ -66,15 +66,23 @@ giscus:
 pjax:
   enable: true
 
+preloader:
+  text:
+    zh-CN: 思索中
+
 player:
   disable_on_mobile: false
   position: before_sidebar
   aplayer:
-    enable: false
+    enable: true
     options:
-      audio: []
+      audio:
+        - name: Orion
+          artist: YOASOBI
+          url: /music/yoasobi-orion.m4a
+          cover: /images/site-cover.svg
       fixed: true
-      autoplay: true
+      autoplay: false
       loop: all
       order: list
       preload: none
@@ -84,4 +92,4 @@ player:
       lrcType: 0
 
 reimu_cursor:
-  enable: false
+  enable: true

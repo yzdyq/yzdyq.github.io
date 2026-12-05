@@ -26,7 +26,7 @@
 - 新文章模板位于 `archetypes/default.md`，默认 `draft: false`、`comments: true`。新建文章后请检查标题、日期、草稿状态、评论开关和 slug。
 - Giscus 已在主题参数中启用，实际参数位于 `config/_default/params.yml`，评论关联 GitHub Discussions。不要猜测或随意改动 `repoId`、`categoryId`。
 - 头像和首页/默认封面使用项目自有 SVG，分别位于 `static/avatar/avatar.svg` 和 `static/images/site-cover.svg`。默认封面列表在 `data/covers.yml`。
-- APlayer 当前关闭，尚无音轨。搜索页 `content/search.md` 是占位页，不代表搜索功能已完成。
+- APlayer 已启用，播放 `static/music/yoasobi-orion.m4a` 中的《Orion》；访客点击后播放，不自动播放。新增音频前应确认拥有公开播放授权。搜索页 `content/search.md` 是占位页，不代表搜索功能已完成。
 - `my_site/新建文本文档.html` 是独立练习文件，不属于 Hugo 内容，不会自动发布为博客页面。
 - 根目录的 `明日继续.md` 是本机续作笔记，可能记录较早的主题或部署状态。若与当前配置、本文档或线上实际情况冲突，不要照旧笔记执行。
 
