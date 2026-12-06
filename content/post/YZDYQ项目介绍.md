@@ -1,6 +1,6 @@
 ---
 title: "yzydq博客的哲思"
-slug: instruction
+slug: presentation
 date: "2026-12-06T08:40:00+08:00"
 draft: false
 description: "关于创站的哲思与人机关系的考量"
